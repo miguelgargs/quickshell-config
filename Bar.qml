@@ -36,9 +36,14 @@ PanelWindow {
 
         Clock { anchors.centerIn: parent }
 
+        // Should display the curr locale
+        KeyboardLayout { anchors {right: systemstats.left; rightMargin: 16; verticalCenter: parent.verticalCenter }}
+
         SystemStats {
+            id: systemstats
             anchors { right: tray.left; rightMargin: 16; verticalCenter: parent.verticalCenter }
         }
+
 
         Tray {
             id: tray
